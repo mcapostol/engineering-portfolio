@@ -1,0 +1,23 @@
+[
+  {
+    "id": "SYN-ENERGY-01",
+    "title": "Synthetic energy efficiency call",
+    "source_url": "https://example.invalid/funding/energy",
+    "review_status": "verified",
+    "deadline": "2026-12-05"
+  },
+  {
+    "id": "SYN-DIGITAL-02",
+    "title": "Synthetic digital transition call",
+    "source_url": "https://example.invalid/funding/digital",
+    "review_status": "needs_review",
+    "deadline": "2027-02-15"
+  },
+  {
+    "id": "SYN-RESEARCH-03",
+    "title": "Synthetic research programme",
+    "source_url": "https://example.invalid/funding/research",
+    "review_status": "needs_review",
+    "deadline": null
+  }
+]
